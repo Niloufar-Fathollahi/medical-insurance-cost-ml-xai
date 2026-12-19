@@ -2,6 +2,8 @@
 
 This project predicts medical insurance premiums with three tree-based ensemble models: Random Forest (RF), Gradient Boosting Machine (GBM) and Extreme Gradient Boosting (XGBoost). It then explains the predictions with Explainable AI (XAI) methods: SHAP and Individual Conditional Expectation (ICE) plots.
 
+This notebook is an independent reproduction of the study by Orji and Ukwandu (2024); see [Reference](#reference).
+
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Niloufar-Fathollahi/medical-insurance-cost-ml-xai/blob/main/predicting_medical_insurance_cost_using_ml_and_xai.ipynb)
 
 ## Dataset
@@ -54,6 +56,10 @@ pip install -r requirements.txt
 ├── requirements.txt                                           # Python dependencies
 └── README.md
 ```
+
+## Reference
+
+Orji, U., & Ukwandu, E. (2024). Machine learning for an explainable cost prediction of medical insurance. *Machine Learning with Applications, 15*, 100516. https://doi.org/10.1016/j.mlwa.2023.100516
 
 ## Author
 
